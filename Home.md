@@ -18,3 +18,8 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 ![Officen asennusvalinnat](https://github.com/OliverKarjalainen/Testirepo/blob/main/docs/pictures/OfficeValinnat.png)
 
 Asennettavissa osissa on valintana "Suorita kaikki paikallisena" (1).  Valintojen jälkeen painetaan `Asenna`-painiketta (2).
+
+### **Github Desktop**
+Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
+
+![Github Desktop ohjelman käyttöliittymä](https://github.com/OliverKarjalainen/Testirepo/blob/main/docs/pictures/GithubDesktop.png)
