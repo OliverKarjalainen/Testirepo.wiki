@@ -23,3 +23,5 @@ Asennettavissa osissa on valintana "Suorita kaikki paikallisena" (1).  Valintoje
 Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
 
 ![Github Desktop ohjelman käyttöliittymä](https://github.com/OliverKarjalainen/Testirepo/blob/main/docs/pictures/GithubDesktop.png)
+
+Luettelo muuttuneista tiedostoista (1), painike, jolla muuttuneet tiedostot siirretään versionhallintaan (2), repositorin avaaminen resurssien hallinnassa (3), etärepositorion avaaminen (4), etärepositorion päivitys (5) ja (6). Valikkoriviltä (7) voi avata muita repositorioita ja tehdä tyypillisimpiä muokkauksia. 
